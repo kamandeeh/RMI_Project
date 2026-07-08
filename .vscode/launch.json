@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Server",
+            "request": "launch",
+            "mainClass": "Server",
+            "classPaths": [
+                "${workspaceFolder}",
+                "${workspaceFolder}/lib/mysql-connector-j-9.7.0.jar"
+            ]
+        },
+        {
+            "type": "java",
+            "name": "Launch StudentClientApp",
+            "request": "launch",
+            "mainClass": "StudentClientApp",
+            "vmArgs": "--module-path \"C:\\Users\\zurue\\Downloads\\javafx-26_windows-x64_bin-sdk (1)\\javafx-sdk-26.0.1\\lib\" --add-modules javafx.controls,javafx.fxml",
+            "classPaths": [
+                "${workspaceFolder}",
+                "${workspaceFolder}/lib/mysql-connector-j-9.7.0.jar"
+            ]
+        }
+    ]
+}
